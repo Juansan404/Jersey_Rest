@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(del \"C:\\Users\\User\\Desktop\\FPDAM\\SEGUNDO CURSO\\PSP\\ServidorJersey\\src\\main\\java\\dam\\saruman\\controller\\MessageExample.java\")"
+    ]
+  }
+}
